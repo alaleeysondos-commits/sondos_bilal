@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <aside class="login-aside">
+            <h2 class="aside-title">Try It For Free Today!</h2>
+            <p class="aside-text">No credit card Required · 30 Day Free Trial</p>
+        </aside>
+        <main class="login-main">
+            <div class="login-form">
+                <!-- استخدم method="get" بدلاً من post لتجنب 405 -->
+                <form id="signin-form" action="home_page.html" method="get" autocomplete="off">
+                    <h1 class="form-title">Welcome Back!</h1>
+
+                    <!-- required يضمن عدم ترك الحقول فارغة -->
+                    <input type="text" name="user-name" id="u-name" placeholder="User name" class="input-field"
+                        required>
+                    <input type="password" name="user-pass" id="u-pass" placeholder="Password" class="input-field"
+                        required>
+
+                    <!-- زر إرسال -->
+                    <button type="submit" class="btn-submit">SIGN IN</button>
+                </form>
+            </div>
+            <footer class="login-footer">
+                <p>&copy; All rights reserved.</p>
+            </footer>
+        </main>
+    </div>
+</body>
+
+</html>

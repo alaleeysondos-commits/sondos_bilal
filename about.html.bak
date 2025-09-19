@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Su Cake</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- CSS الخاص بك -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="about-body">
+
+    <!-- Header with Navigation Bar -->
+    <header class="about-header">
+        <div class="header-logo">
+            <h4 class="logo-text">Su Cake</h4>
+        </div>
+        <nav class="header-nav">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#about-section" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#flavors-section" class="nav-link">Flavors</a></li>
+                <li class="nav-item"><a href="#gallery-section" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#contact-section" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about-section" class="about-section">
+        <div class="section-container">
+            <h1 class="about-title">Discover Su Cake</h1>
+            <p class="about-description">
+                Welcome to <strong>Su Cake</strong>! Every slice is a little piece of happiness crafted with love
+                and care.
+            </p>
+            <p class="about-description">
+                Our cakes are made with the finest ingredients, blending flavors to create a magical experience.
+            </p>
+        </div>
+    </section>
+
+    <!-- Flavors Section -->
+    <section id="flavors-section" class="flavors-section">
+        <div class="section-container">
+            <h2 class="section-title">Our Flavors</h2>
+            <p class="section-description">
+                From rich chocolate to fresh fruits, every flavor is carefully crafted to delight your senses. Discover
+                your favorite today!
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Slider Section (Placeholder) -->
+    <section id="gallery-section" class="slider-section">
+        <div class="section-container">
+            <h2 class="section-title">Gallery Slider</h2>
+            <p class="section-description">
+                <!-- TODO: Add your animated slider images here -->
+                This section is reserved for the image slider. Add your photos using your preferred slider plugin or
+                code.
+            </p>
+        </div>
+        <div class="slider-placeholder">
+            <!-- Empty div as placeholder for images -->
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-description">
+                Reach out to us for custom orders or inquiries. We’d love to hear from you!
+            </p>
+            <!-- Contact Form -->
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <!-- Contact Icons -->
+            <div class="contact-icons">
+                <a href="#"><i class="fas fa-phone"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-map-marker-alt"></i></a>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
